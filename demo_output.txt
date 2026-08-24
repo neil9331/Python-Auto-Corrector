@@ -1,0 +1,101 @@
+==============================================================================
+ Python Auto-Corrector -- analysis of samples/sample_buggy.py
+==============================================================================
+26 suggestion(s) found.
+
+     2 | Ths module contains a few simple utilties for working with a shoping
+         ^^^
+         [DOCSTRING SPELLING | confidence: high] Possible misspelling in docstring: 'Ths' -> 'the'?  (also consider: this, thus)
+                                          ^^^^^^^^
+                                          [DOCSTRING SPELLING | confidence: high] Possible misspelling in docstring: 'utilties' -> 'utilities'?  (also consider: utilizes, unities)
+                                                                      ^^^^^^^
+                                                                      [DOCSTRING SPELLING | confidence: high] Possible misspelling in docstring: 'shoping' -> 'shopping'?  (also consider: showing, sloping)
+
+     3 | cart of prices.  It is intentionaly full of typos in  keywords,
+                                ^^^^^^^^^^^^
+                                [DOCSTRING SPELLING | confidence: high] Possible misspelling in docstring: 'intentionaly' -> 'intentional'?  (also consider: intentionally)
+
+     5 | somthing realistic to detect and fix.
+         ^^^^^^^^
+         [DOCSTRING SPELLING | confidence: high] Possible misspelling in docstring: 'somthing' -> 'something'?  (also consider: soothing, nothing)
+
+     8 | improt math
+         ^^^^^^
+         [KEYWORD TYPO | confidence: high] 'improt' looks like a misspelled Python keyword -- did you mean 'import'?
+
+    12 |     """Recieve a list of prices and retrun thier total."""
+             ^^^^^^^
+             [DOCSTRING SPELLING | confidence: high] Possible misspelling in docstring: 'Recieve' -> 'receive'?  (also consider: relieve, believe)
+                                          ^^^^^^
+                                          [DOCSTRING SPELLING | confidence: high] Possible misspelling in docstring: 'retrun' -> 'return'?  (also consider: rerun, retain)
+                                                 ^^^^^
+                                                 [DOCSTRING SPELLING | confidence: high] Possible misspelling in docstring: 'thier' -> 'their'?  (also consider: tier, thieu)
+
+    14 |     fpr price in prices:
+             ^^^
+             [KEYWORD TYPO | confidence: high] 'fpr' looks like a misspelled Python keyword -- did you mean 'for'?  (also consider: or)
+
+    16 |     # Round the total the the nearest cent before returning it
+                                   ^^^^^^^
+                                   [GRAMMAR | confidence: medium] Repeated word: 'the the'.
+
+    17 |     return round(toal, 2)
+                          ^^^^
+                          [UNDEFINED NAME | confidence: high] 'toal' is not defined anywhere in this file -- did you mean 'total'?  (also consider: eval, bool)
+
+    23 |     fro price in prices:
+             ^^^
+             [KEYWORD TYPO | confidence: high] 'fro' looks like a misspelled Python keyword -- did you mean 'for'?  (also consider: from, or)
+
+    24 |         # Substract the discount amount form the original price
+                   ^^^^^^^^^
+                   [COMMENT SPELLING | confidence: high] Possible misspelling in comment: 'Substract' -> 'subtract'?  (also consider: abstract, subtracts)
+
+    33 |         retrun None
+                 ^^^^^^
+                 [KEYWORD TYPO | confidence: high] 'retrun' looks like a misspelled Python keyword -- did you mean 'return'?
+
+    38 |             biggest = pryce
+                               ^^^^^
+                               [UNDEFINED NAME | confidence: high] 'pryce' is not defined anywhere in this file -- did you mean 'price'?  (also consider: prices)
+
+    42 | clas ShoppingCart:
+         ^^^^
+         [KEYWORD TYPO | confidence: high] 'clas' looks like a misspelled Python keyword -- did you mean 'class'?  (also consider: as)
+
+    43 |     """Represents a shoping cart that accumulates items and thier cost."""
+                          ^^^^^^^
+                          [DOCSTRING SPELLING | confidence: high] Possible misspelling in docstring: 'shoping' -> 'shopping'?  (also consider: showing, sloping)
+                                                                  ^^^^^
+                                                                  [DOCSTRING SPELLING | confidence: high] Possible misspelling in docstring: 'thier' -> 'their'?  (also consider: tier, thieu)
+
+    49 |         # Append a new itme too the cart
+                                ^^^^
+                                [COMMENT SPELLING | confidence: high] Possible misspelling in comment: 'itme' -> 'time'?  (also consider: item, the)
+
+    53 |         prices = [price fro name, price in self.itmes]
+                                 ^^^
+                                 [KEYWORD TYPO | confidence: high] 'fro' looks like a misspelled Python keyword -- did you mean 'for'?  (also consider: from, or)
+                                                    ^^^^^
+                                                    [UNDEFINED ATTRIBUTE | confidence: high] 'self.itmes' is never assigned in class 'ShoppingCart' -- did you mean 'self.items'?
+
+    58 |     wihle len(cart.items) == 0:
+             ^^^^^
+             [KEYWORD TYPO | confidence: high] 'wihle' looks like a misspelled Python keyword -- did you mean 'while'?
+
+    63 |         # Print eache item's name and its price, nicely formatted
+                         ^^^^^
+                         [COMMENT SPELLING | confidence: high] Possible misspelling in comment: 'eache' -> 'each'?  (also consider: ache, cache)
+
+    64 |         pirnt(f"{name}: ${price:.2f}")
+                 ^^^^^
+                 [UNDEFINED NAME | confidence: high] 'pirnt' is not defined anywhere in this file -- did you mean 'print'?  (also consider: int)
+
+    72 |     prnt("Total:", calculate_total([p for _, p in cart.items]))
+             ^^^^
+             [UNDEFINED NAME | confidence: high] 'prnt' is not defined anywhere in this file -- did you mean 'print'?  (also consider: int)
+
+------------------------------------------------------------------------------
+Applied 15 high-confidence automatic fix(es).
+Auto-corrected file written to: samples/sample_buggy_autocorrected.py
+(11 suggestion(s) left for manual review -- lower confidence or multi-line docstring positions.)
